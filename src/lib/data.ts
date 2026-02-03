@@ -7,6 +7,10 @@ export const pages = [
 	"careers",
 ];
 
+/* =========================
+   SERVICES TYPES + DATA
+========================= */
+
 export type ServiceCategory = {
 	name: string;
 	summary: string;
@@ -26,7 +30,7 @@ export type FeatureItem = {
 
 export const services: ServiceCategory[] = [
 	{
-		name: "Design",
+		name: "At Skyfall",
 		summary:
 			"At Squareup, our design team is passionate about creating stunning, user-centric designs that captivate your audience and elevate your brand. We believe that great design is not just about aesthetics; it's about creating seamless and intuitive user experiences.",
 		tagline: "Our design services include:",
@@ -35,19 +39,19 @@ export const services: ServiceCategory[] = [
 				name: "User Experience (UX) Design",
 				features: [
 					{
-						icon: "/assets/svgs/window-click.svg",
+						icon: "/assets/images/chic.png",
 						name: "User Research and Persona Development",
 					},
 					{
-						icon: "/assets/svgs/document-click.svg",
+						icon: "/assets/images/hungry.png",
 						name: "Information Architecture and Wireframing",
 					},
 					{
-						icon: "/assets/svgs/radio-click.svg",
+						icon: "/assets/images/event.png",
 						name: "Interactive Prototyping and User Testing",
 					},
 					{
-						icon: "/assets/svgs/up-down-stars.svg",
+						icon: "/assets/images/pro.png",
 						name: "UI Design and Visual Branding",
 					},
 				],
@@ -56,19 +60,19 @@ export const services: ServiceCategory[] = [
 				name: "User Interface (UI) Design",
 				features: [
 					{
-						icon: "/assets/svgs/speedy-click.svg",
+						icon: "/assets/images/dream.png",
 						name: "Intuitive and Visually Appealing Interface Design",
 					},
 					{
-						icon: "/assets/svgs/ladybug.svg",
+						icon: "/assets/images/fit.png",
 						name: "Custom Iconography and Illustration",
 					},
 					{
-						icon: "/assets/svgs/pen-tip.svg",
+						icon: "/assets/images/global.png",
 						name: "Typography and Color Palette Selection",
 					},
 					{
-						icon: "/assets/svgs/blocks-scroll.svg",
+						icon: "/assets/images/edu.png",
 						name: "Responsive Design for Various Devices",
 					},
 				],
@@ -77,11 +81,11 @@ export const services: ServiceCategory[] = [
 				name: "Branding and Identity",
 				features: [
 					{
-						icon: "/assets/svgs/circle.svg",
+						icon: "/assets/images/wand.png",
 						name: "Logo Design and Visual Identity Development",
 					},
 					{
-						icon: "/assets/svgs/all-directions.svg",
+						icon: "/assets/images/connect.png",
 						name: "Brand Strategy and Positioning",
 					},
 					{
@@ -237,5 +241,112 @@ export const services: ServiceCategory[] = [
 				],
 			},
 		],
+	},
+];
+
+/* =========================
+   WORK TYPES + DATA (FIXED)
+========================= */
+
+export type WorkItem = {
+	topLabel: string | undefined;
+	category?: string; // top small label (like screenshot)
+	title: string;
+	description: string;
+	summary?: string;
+	image: string;
+	link: string;
+};
+
+export const works: WorkItem[] = [
+	{
+		category: "E-Commerce Platform for Fashion Hub",
+		title: "Chic Boutique",
+		description:
+			"We developed a visually stunning and user-friendly e-commerce platform for Chic Boutique, a renowned fashion retailer. The platform featured seamless product browsing, secure payment integration, and personalized recommendations, resulting in increased online sales and customer satisfaction.",
+		image: "/assets/images/chic.png",
+		link: "https://www.chicboutique.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Mobile App for Food Delivery Service",
+		title: "HungryBites",
+		description:
+			"HungryBites approached us to create a mobile app that streamlined their food delivery service. The app included features like real-time order tracking, easy menu customization, and secure payment options, resulting in improved customer convenience and operational efficiency.",
+		image: "/assets/images/hungry.png",
+		link: "https://www.hungrybites.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Event Management Platform",
+		title: "EventMasters",
+		description:
+			"An event management platform with booking, ticketing, and attendee tools to streamline operations and enhance user experience.",
+		image: "/assets/images/event.png",
+		link: "https://www.eventmasters.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Logistics & Operations System",
+		title: "ProTech Solutions",
+		description:
+			"A scalable logistics system that automates inventory, order processing, and tracking to boost operational efficiency.",
+		image: "/assets/images/pro.png",
+		link: "https://www.protechsolutions.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Real Estate Portal",
+		title: "Dream Homes Realty",
+		description:
+			"A real estate portal with advanced filters, interactive maps, and a clean UI to help users find their dream homes easily.",
+		image: "/assets/images/dream.png",
+		link: "https://www.dreamhomesrealty.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Fitness Tracking App",
+		title: "FitLife Tracker",
+		description:
+			"A fitness app offering personalized workout plans, activity tracking, and social sharing to promote healthier lifestyles.",
+		image: "/assets/images/fit.png",
+		link: "https://www.fitlifetracker.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Supply Chain Optimization",
+		title: "Global Logistics Solutions",
+		description:
+			"Custom software for supply chain optimization, including inventory management, order automation, and logistics tracking.",
+		image: "/assets/images/global.png",
+		link: "https://www.globallogisticssolutions.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Online Learning Platform",
+		title: "EduConnect",
+		description:
+			"An online learning platform with virtual classrooms, multimedia content, and student progress tracking for all ages.",
+		image: "/assets/images/edu.png",
+		link: "https://www.educonnect.com",
+		topLabel: undefined,
+	},
+	{
+		category: "Travel Planning App",
+		title: "WanderWise",
+		description:
+			"A travel planning app with personalized itineraries, destination guides, and booking tools for seamless exploration.",
+		image: "/assets/images/wand.png",
+		link: "https://www.wanderwise.com",
+		topLabel: undefined,
+	},
+	{
+		category: "CRM Web Application",
+		title: "ConnectCRM",
+		description:
+			"A CRM web app with lead management, communication tracking, and analytics to help businesses grow customer relationships.",
+		image: "/assets/images/connect.png",
+		link: "https://www.connectcrm.com",
+		topLabel: undefined,
 	},
 ];

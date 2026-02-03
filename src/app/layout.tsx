@@ -26,7 +26,7 @@ export default function RootLayout({
 		<html lang="en">
 			<body className={`relative ${playFair.className} ${barlow.variable}`}>
 				<Header />
-				<div className="padding-container">
+				<div className="padding-container pt-24">
 					<main className="border-t-0 border border-foreground">
 						{children}
 					</main>

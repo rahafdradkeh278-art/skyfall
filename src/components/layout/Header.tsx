@@ -5,7 +5,7 @@ import Link from "next/link";
 import React from "react";
 import useLocation from "@/hooks/use-location";
 import { pages } from "@/lib/data";
-import { captialize } from "@/lib/utils";
+import { capitalize } from "@/lib/utils";
 import Button from "../ui/Button";
 
 function NavbarItems({ currentPage }: { currentPage: string }) {
@@ -83,11 +83,11 @@ function NavbarItem({
 }) {
 	return currentPage === name ? (
 		<li className="py-3 px-4 bg-foreground rounded-md font-semibold">
-			<Link href={href}>{captialize(name)}</Link>
+			<Link href={href}>{capitalize(name)}</Link>
 		</li>
 	) : (
 		<li className="py-3 px-4">
-			<Link href={href}>{captialize(name)} </Link>
+			<Link href={href}>{capitalize(name)} </Link>
 		</li>
 	);
 }
