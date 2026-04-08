@@ -1,5 +1,4 @@
 "use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -25,8 +24,6 @@ function NavbarItems({ currentPage }: { currentPage: string }) {
 
 function Navbar() {
 	const currentPage = useLocation();
-	console.log(currentPage);
-
 	return (
 		<>
 			<nav className="hidden md:flex items-center justify-center">
@@ -34,7 +31,9 @@ function Navbar() {
 					<NavbarItems currentPage={currentPage} />
 				</ul>
 			</nav>
-			<Button className="hidden md:block">Contact Us</Button>
+			<Link href="/contact">
+				<Button className="hidden md:block">Contact Us</Button>
+			</Link>
 		</>
 	);
 }
@@ -53,6 +52,15 @@ function MobileNavbar() {
 				<nav className="absolute w-full left-0 top-24 bg-background backdrop-blur-sm">
 					<ul className="list-none flex flex-col gap-4 p-4">
 						<NavbarItems currentPage={currentPage} />
+						<li className="py-3 px-4">
+							<Link
+								href="/contact"
+								className="w-full block"
+								onClick={() => setIsOpen(false)}
+							>
+								Contact Us
+							</Link>
+						</li>
 					</ul>
 				</nav>
 			)}
@@ -87,7 +95,7 @@ function NavbarItem({
 		</li>
 	) : (
 		<li className="py-3 px-4">
-			<Link href={href}>{capitalize(name)} </Link>
+			<Link href={href}>{capitalize(name)}</Link>
 		</li>
 	);
 }
